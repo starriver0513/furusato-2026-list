@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>ふるさと納税 ほしいものリスト 60選（2026）</title>
+<meta name="description" content="楽天ふるさと納税の公式画像・実価格・おすすめ理由つき厳選60アイテム。気になるものを選んでそのままLINEで共有できます。">
+<meta name="robots" content="noindex, nofollow">
+<style>
+  :root {
+    --bg: #faf9f6;
+    --surface: #ffffff;
+    --ink: #18181b;
+    --muted: #64748b;
+    --border: #e5e7eb;
+    --accent: #e11d48;
+    --accent-soft: #fff1f2;
+    --green: #059669;
+    --green-soft: #ecfdf5;
+    --radius: 16px;
+    --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Header */
+  .hero {
+    background: linear-gradient(135deg, #18181b 0%, #881337 55%, #be123c 100%);
+    color: #fff;
+    padding: 28px 16px 26px;
+  }
+  .hero-in {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(255,255,255,0.16);
+    color: #fef08a;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .hero h1 {
+    margin: 0 0 8px;
+    font-size: clamp(21px, 4vw, 30px);
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+  }
+  .hero p {
+    margin: 0 0 14px;
+    font-size: 13.5px;
+    color: rgba(255,255,255,0.9);
+    max-width: 720px;
+  }
+  .hero-actions {
+    display: flex; flex-wrap: wrap; gap: 8px;
+  }
+  .hero-btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: #fff; color: #881337;
+    padding: 9px 15px; border-radius: 10px;
+    text-decoration: none; font-weight: 800; font-size: 12.5px;
+  }
+  .hero-btn.ghost {
+    background: rgba(255,255,255,0.14); color: #fff;
+    border: 1px solid rgba(255,255,255,0.28);
+  }
+
+  /* Sticky controls */
+  .controls-wrap {
+    position: sticky; top: 0; z-index: 30;
+    background: rgba(250, 249, 246, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 16px;
+  }
+  .controls {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .tabs {
+    display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab {
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: #334155;
+    padding: 7px 13px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .tab.active {
+    background: #18181b; color: #fff; border-color: #18181b;
+  }
+  .tab.fav-tab.active {
+    background: var(--accent); border-color: var(--accent);
+  }
+  .toolbar {
+    display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+  }
+  .search {
+    flex: 1; min-width: 180px;
+    padding: 8px 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    font-size: 13.5px;
+    outline: none;
+  }
+  .search:focus { border-color: #18181b; }
+  .sort {
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  /* Main */
+  .main {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 16px 16px 110px;
+  }
+  .info-strip {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 12px;
+    padding: 11px 14px;
+    font-size: 12.5px;
+    color: #78350f;
+    margin-bottom: 16px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+
+  /* Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .card.picked {
+    border: 2px solid var(--accent);
+    box-shadow: 0 6px 20px rgba(225, 29, 72, 0.12);
+  }
+  .thumb-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #f1f5f9;
+    overflow: hidden;
+  }
+  .thumb-wrap img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.25s ease;
+  }
+  .card:hover .thumb-wrap img { transform: scale(1.03); }
+  .num-badge {
+    position: absolute; top: 10px; left: 10px;
+    background: rgba(24, 24, 27, 0.84);
+    color: #fff; font-size: 11px; font-weight: 800;
+    padding: 3px 8px; border-radius: 999px;
+  }
+  .shelf-badge {
+    position: absolute; top: 10px; right: 10px;
+    background: rgba(255, 255, 255, 0.94);
+    color: #18181b; font-size: 11px; font-weight: 800;
+    padding: 3px 9px; border-radius: 999px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+  }
+  .card-body {
+    padding: 14px 15px 15px;
+    display: flex; flex-direction: column; flex: 1;
+  }
+  .cat-tag {
+    font-size: 11px; font-weight: 800; margin-bottom: 4px;
+  }
+  .card-title {
+    font-size: 15px; font-weight: 800; line-height: 1.4;
+    margin: 0 0 4px;
+  }
+  .rakuten-name {
+    font-size: 11.5px; color: var(--muted);
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    overflow: hidden; margin-bottom: 8px;
+  }
+  .price-row {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 8px; margin-bottom: 10px;
+  }
+  .price {
+    font-size: 20px; font-weight: 900; color: #be123c;
+    font-variant-numeric: tabular-nums;
+  }
+  .price small { font-size: 11px; font-weight: 700; color: var(--muted); margin-left: 2px; }
+  .rating {
+    font-size: 12px; font-weight: 700; color: #d97706; white-space: nowrap;
+  }
+  .reason {
+    background: #f8fafc;
+    border-left: 3px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: 12.5px;
+    color: #334155;
+    margin-bottom: 12px;
+    flex: 1;
+  }
+  .reason b { color: #0f172a; }
+  .card-btns {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+  }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 9px 10px; border-radius: 10px;
+    font-size: 12.5px; font-weight: 800;
+    text-decoration: none; cursor: pointer; border: none;
+    transition: opacity 0.15s ease, transform 0.1s ease;
+  }
+  .btn:active { transform: scale(0.98); }
+  .btn-pick {
+    background: var(--accent-soft); color: var(--accent);
+    border: 1px solid rgba(225, 29, 72, 0.25);
+  }
+  .card.picked .btn-pick {
+    background: var(--accent); color: #fff; border-color: var(--accent);
+  }
+  .btn-rakuten {
+    background: #18181b; color: #fff;
+  }
+  .alt-link {
+    display: block; text-align: center; margin-top: 7px;
+    font-size: 11.5px; color: var(--muted); text-decoration: underline;
+  }
+
+  /* Sticky Bottom Bar */
+  .dock {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: rgba(24, 24, 27, 0.96);
+    color: #fff;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.18);
+  }
+  .dock-in {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 10px; flex-wrap: wrap;
+  }
+  .dock-stat { font-size: 13px; }
+  .dock-stat strong { font-size: 17px; color: #fef08a; margin-left: 4px; }
+  .dock-btns { display: flex; gap: 8px; align-items: center; }
+  .dock-copy {
+    background: #10b981; color: #fff; border: none;
+    padding: 10px 16px; border-radius: 10px;
+    font-size: 13px; font-weight: 800; cursor: pointer;
+  }
+  .dock-clear {
+    background: rgba(255,255,255,0.14); color: #fff; border: none;
+    padding: 10px 12px; border-radius: 10px;
+    font-size: 12px; font-weight: 700; cursor: pointer;
+  }
+  .toast {
+    position: fixed; bottom: 86px; left: 50%; transform: translateX(-50%);
+    background: #059669; color: #fff; padding: 10px 18px; border-radius: 999px;
+    font-weight: 800; font-size: 13px; z-index: 50;
+    opacity: 0; pointer-events: none; transition: opacity 0.2s ease;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  }
+  .toast.show { opacity: 1; }
+  .empty {
+    text-align: center; padding: 48px 16px; color: var(--muted); font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="hero-badge">🎁 2026年12月31日まで｜楽天ふるさと納税 厳選60選</div>
+    <h1>ふるさと納税 ほしいものリスト 60選</h1>
+    <p>長期保存できるご当地食材・小型食洗機・4Kモニター・ワンちゃん（チワプー）用・保存器具・消耗品・冷凍グルメを厳選。気になるものを「❤️ ほしい！」で選ぶと、下のボタンからそのままLINEで送れます。</p>
+    <div class="hero-actions">
+      <a class="hero-btn" href="https://event.rakuten.co.jp/furusato/" target="_blank" rel="noopener">🛒 楽天ふるさと納税トップを見る ↗</a>
+      <a class="hero-btn ghost" href="https://event.rakuten.co.jp/furusato/ranking/" target="_blank" rel="noopener">🏆 総合ランキングを見る ↗</a>
+    </div>
+  </div>
+</header>
+
+<div class="controls-wrap">
+  <div class="controls">
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-cat="all">すべて (60)</button>
+      <button class="tab" data-cat="long">🥫 1年以上保存 (10)</button>
+      <button class="tab" data-cat="tech">🖥️ 食洗機・家電 (8)</button>
+      <button class="tab" data-cat="pet">🐶 ワンちゃん用 (8)</button>
+      <button class="tab" data-cat="tool">🍳 保存器具 (8)</button>
+      <button class="tab" data-cat="daily">🧻 生活消耗品 (12)</button>
+      <button class="tab" data-cat="frozen">🥩 冷凍グルメ (14)</button>
+      <button class="tab fav-tab" data-cat="picked" id="favTab">❤️ 選んだもの (0)</button>
+    </div>
+    <div class="toolbar">
+      <input type="search" id="search" class="search" placeholder="キーワードで絞り込み（例：食洗機、ホタテ、犬、缶詰）">
+      <select id="sort" class="sort">
+        <option value="default">おすすめ順</option>
+        <option value="price_asc">金額が安い順</option>
+        <option value="price_desc">金額が高い順</option>
+        <option value="rating">評価が高い順</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<main class="main">
+  <div class="info-strip">
+    💡 <strong>使い方：</strong>各カードの「楽天で見る」で詳細をチェックして、欲しいものに<strong>「🤍 ほしい！」</strong>をタップ → 画面下の<strong>「📋 LINE用にコピー」</strong>を押してそのまま送ってください。（※価格は2026年12月時点の楽天掲載目安です。在庫・価格はリンク先が最新になります）
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<div class="dock">
+  <div class="dock-in">
+    <div class="dock-stat">
+      選択中：<span id="pickCount">0</span>個 ／ 合計めやす<strong id="pickTotal">¥0</strong>
+    </div>
+    <div class="dock-btns">
+      <button class="dock-clear" id="clearBtn" type="button">リセット</button>
+      <button class="dock-copy" id="copyBtn" type="button">📋 選んだリストをLINE用にコピー</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">コピーしました！そのままLINEに貼ってね</div>
+
+<script>
+const ITEMS = [{"id": 1, "cat": "long", "title": "三陸産 無添加ツナ缶・さば缶", "item_name": "【ふるさと納税】《内容量・配送時期が選べる》 さば缶 味噌煮 水煮 12缶 24缶 缶詰 さば缶詰 サバ缶 鯖缶 缶 鯖 味噌 国産 常温 長期保管 備蓄 常温保存 防災 非常食 保存食 缶詰め セット 保存料 無添加 さばの味噌煮 STIみやぎ ふるさと納税", "shelf": "常温 2〜3年", "reason": "化学調味料不使用で素材の味が段違い。パスタ・サラダ・おにぎりに万能で2〜3年常温保存できる最強ストック。", "price": 13000, "rating": 4.77, "review_count": 233, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f042021-ishinomaki/cabinet/09781204/is102-sku_r_top.jpg", "item_url": "https://item.rakuten.co.jp/f042021-ishinomaki/is1020102/", "search_url": "https://search.rakuten.co.jp/search/event/%E7%84%A1%E6%B7%BB%E5%8A%A0+%E3%83%84%E3%83%8A%E7%BC%B6+%E3%81%95%E3%81%B0%E7%BC%B6/?ev=40&s=5"}, {"id": 2, "cat": "long", "title": "ホテイのやきとり缶詰 24缶セット", "item_name": "【ふるさと納税】 業界シェアNo.1 やきとり 缶詰 6種 計12缶 食べ比べ セット ホテイ HOTEI 炭火 備蓄 防災 非常食 保存食 キャンプ おつまみ 贈答 プレゼント ギフト 国産 鶏肉 富士市 [sf001-059]", "shelf": "常温 約3年", "reason": "炭火焼きの香ばしさで夜食・おつまみ・非常食に最強。3年持つから何箱あっても困らない定番。", "price": 10000, "rating": 4.81, "review_count": 16, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f222101-fuji/cabinet/001/10536753/sf001-059-s-r.jpg", "item_url": "https://item.rakuten.co.jp/f222101-fuji/1882/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%9B%E3%83%86%E3%82%A4+%E3%82%84%E3%81%8D%E3%81%A8%E3%82%8A+%E7%BC%B6%E8%A9%B0/?ev=40&s=5"}, {"id": 3, "cat": "long", "title": "気仙沼 海鮮・オイルサーディン缶詰セット", "item_name": "【ふるさと納税】 三陸食堂 煮魚 惣菜 セット 【選べる種類】 [阿部長商店 宮城県 気仙沼市 20566163] 簡単調理 レトルト 魚 レンジ 長期保存 魚料理 和食 常温保存 さんま いわし さば ぶり 蒲焼 味噌煮 つみれ汁 和食 常温保存 個包装", "shelf": "常温 2〜3年", "reason": "開けるだけでビストロ級の一品になるご当地海鮮缶。お酒にもパスタにも最高で長期保存OK。", "price": 8500, "rating": 4.76, "review_count": 204, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f042056-kesennuma/cabinet/2026/imgrc0114735589.jpg", "item_url": "https://item.rakuten.co.jp/f042056-kesennuma/20560615/", "search_url": "https://search.rakuten.co.jp/search/event/%E6%B0%97%E4%BB%99%E6%B2%BC+%E7%BC%B6%E8%A9%B0+%E3%82%BB%E3%83%83%E3%83%88/?ev=40&s=5"}, {"id": 4, "cat": "long", "title": "仙台 牛タン缶詰・デミグラス煮込み缶", "item_name": "【ふるさと納税】 丸亀の極旨！ カレーうどん 選べる 半生 ゆで スープ付 4人前 6人前 16人前 24人前 定期便 3回 6回 12回 讃岐うどん カレー うどん 丸亀 香川県 丸亀市", "shelf": "常温 2〜3年", "reason": "常温で2〜3年持つのに温めるだけで本格牛タン。忙しい日のご褒美おかずに最高。", "price": 3000, "rating": 4.52, "review_count": 305, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f372021-marugame/cabinet/12152563/miyatake011_r_01.jpg", "item_url": "https://item.rakuten.co.jp/f372021-marugame/53410563/", "search_url": "https://search.rakuten.co.jp/search/event/%E7%89%9B%E3%82%BF%E3%83%B3+%E7%BC%B6%E8%A9%B0/?ev=40&s=5"}, {"id": 5, "cat": "long", "title": "ご当地ブランド牛レトルトカレー詰め合わせ", "item_name": "【ふるさと納税】訳あり 飛騨牛レトルトカレー 通常160g 12・25・40袋／ちょっとリッチ270g 5・12袋 選べる2タイプ 外箱なしの簡易包装 常温 ふるさと清見21 ビーフカレー ご当地カレー 常温保存 惣菜 詰め合わせ レトルト食品 飛騨高山 おかず 牛肉 パウチ 牛肉入 DC006VP", "shelf": "常温 1〜2年", "reason": "飛騨牛・松阪牛などの贅沢カレーが常温1〜2年保存OK。料理したくない日の救世主。", "price": 10000, "rating": 4.64, "review_count": 746, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f212032-takayama/cabinet/2/41/r_dc006_1_sku.jpg", "item_url": "https://item.rakuten.co.jp/f212032-takayama/tr3296/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%81%94%E5%BD%93%E5%9C%B0+%E3%83%AC%E3%83%88%E3%83%AB%E3%83%88%E3%82%AB%E3%83%AC%E3%83%BC+%E8%A9%B0%E3%82%81%E5%90%88%E3%82%8F%E3%81%9B/?ev=40&s=5"}, {"id": 6, "cat": "long", "title": "フリーズドライ味噌汁・スープ大容量セット", "item_name": "【ふるさと納税】【自治体厳選】フンドーキン フリーズドライ＆即席生みそタイプ 簡単・便利！3種類のみそ汁食べ比べセット 58食分 みそ汁 味噌汁 お湯を注ぐだけ 簡単 カンタン スープ 和食 即席 インスタント 食品 フンドーキンの味噌100%使用 国産 九州 大分県 臼杵市", "shelf": "常温 約1年", "reason": "お湯を注ぐだけ10秒で具だくさん。常温で軽くて1年持つから2人暮らしに超便利。", "price": 15000, "rating": 4.7, "review_count": 54, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f442062-usuki/cabinet/f_fundokin/ax0150_00.jpg", "item_url": "https://item.rakuten.co.jp/f442062-usuki/ax0063/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%95%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%89%E3%83%A9%E3%82%A4+%E5%91%B3%E5%99%8C%E6%B1%81+%E3%82%B9%E3%83%BC%E3%83%97/?ev=40&s=5"}, {"id": 7, "cat": "long", "title": "秋田 稲庭うどん / 讃岐うどん 乾麺ギフト", "item_name": "【ふるさと納税】稲庭古来堂 訳あり 非常に短い麺含む 稲庭うどん 800g×6袋 計4.8kgを1回お届け 伝統製法認定 稲庭古来うどん 防災 備蓄 非常食 長期保存可能 [乾麺 干麺 干し麺 細麺 無添加 時短 離乳食 介護食 カット手間なし ご当地 お取り寄せ 手綯 てない]", "shelf": "常温 1〜2年", "reason": "つるっと高級感のある乾麺は常温で1〜2年保存OK。夏も冬も食べられて外れなし。", "price": 16000, "rating": 4.42, "review_count": 118, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f052159-semboku/cabinet/img/p/02_ikd/02_ikd-110601.jpg", "item_url": "https://item.rakuten.co.jp/f052159-semboku/56600537/", "search_url": "https://search.rakuten.co.jp/search/event/%E7%A8%B2%E5%BA%AD%E3%81%86%E3%81%A9%E3%82%93+%E4%B9%BE%E9%BA%BA/?ev=40&s=5"}, {"id": 8, "cat": "long", "title": "国産純粋はちみつ 食べ比べセット", "item_name": "【ふるさと納税】《選べる 容量 本数》＼使いやすい容器／ MINOKAMO HONEY はちみつ 200g 300g 1本～4本 国産 無添加 純粋 100％天然 百花蜜 蜂蜜 ハチミツ ハニー 保存食 ギフト 藤井養蜂 美濃加茂市", "shelf": "常温 2〜3年+", "reason": "純粋はちみつは実質腐らない最強保存食。ヨーグルト・トースト・料理に毎日使える。", "price": 6000, "rating": 4.83, "review_count": 485, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f212113-minokamo/cabinet/12199253/imgrc0103248899.jpg", "item_url": "https://item.rakuten.co.jp/f212113-minokamo/10000834/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%9B%BD%E7%94%A3+%E7%B4%94%E7%B2%8B+%E3%81%AF%E3%81%A1%E3%81%BF%E3%81%A4/?ev=40&s=5"}, {"id": 9, "cat": "long", "title": "小豆島産 エキストラバージンオリーブオイル", "item_name": "【ふるさと納税】エキストラバージン（EXV）オリーブオイル3本入ギフト（150ml×3本）スペイン産 | 油 あぶら 食品 加工食品 人気 おすすめ 送料無料", "shelf": "常温 1〜1.5年", "reason": "スーパーでは手に入らない香りの良さ。パン・サラダ・パスタが一気にレストラン級に。", "price": 11000, "rating": 4.9, "review_count": 41, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f373249-shodoshima/cabinet/frp_goods/frp004/14677006.jpg", "item_url": "https://item.rakuten.co.jp/f373249-shodoshima/dj01/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%B0%8F%E8%B1%86%E5%B3%B6+%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96%E3%82%AA%E3%82%A4%E3%83%AB/?ev=40&s=5"}, {"id": 10, "cat": "long", "title": "国産パックご飯 24〜48食セット", "item_name": "【ふるさと納税】 ランキング1位獲得！ 玄米ごはんパック こしひかり 選べる 回数 120g 12個-48個 1回-6回 定期便 玄米 米 ごはん ご飯 こめ パックライス パックご飯 パックごはん ご飯パック ごはんパック パック ライス 備蓄 保存 非常 防災 レンジ 温めるだけ", "shelf": "常温 約1年", "reason": "レンジ2分で炊きたての味。常温1年保存できて冷凍庫も一切圧迫しない鉄板ストック。", "price": 8000, "rating": 4.63, "review_count": 139, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f272175-matsubara/cabinet/10954449/imgrc0120791742.jpg", "item_url": "https://item.rakuten.co.jp/f272175-matsubara/maisyo64/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%91%E3%83%83%E3%82%AF%E3%81%94%E9%A3%AF+24%E9%A3%9F/?ev=40&s=5"}, {"id": 11, "cat": "tech", "title": "パナソニック 小型食洗機「SOLOTA（ソロタ）」", "item_name": "【ふるさと納税】パナソニック 食器洗い乾燥機 NP-TMLK1-K ブラック | NP-TMLK1-K ブラック 草津市 滋賀県 食器洗い乾燥機 食洗機 家電 キッチン用品 台所 省スペース設計 タンク式 工事不要 時短 家事効率アップ 人気 おすすめ 送料無料", "shelf": "家電・永年", "reason": "工事不要のタンク式＆幅約31cmの超スリム設計。賃貸キッチンにも置けて皿洗いの手間がゼロに。", "price": 151000, "rating": null, "review_count": null, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f252069-kusatsu/cabinet/frp_goods/frp003/102207399.jpg", "item_url": "https://item.rakuten.co.jp/f252069-kusatsu/cv057/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF+%E9%A3%9F%E6%B4%97%E6%A9%9F+SOLOTA/?ev=40&s=5"}, {"id": 12, "cat": "tech", "title": "パナソニック タンク式スリム食洗機（2〜3人用）", "item_name": "【ふるさと納税】パナソニック 食器洗い乾燥機 NP-TML1-W | コンパクト設計 節水 静音設計 タンク式 工事不要 時短 家事効率アップ 人気 おすすめ 食洗機 台所 家電 キッチン用品 新生活 応援グッズ 通販 送料無料", "shelf": "家電・永年", "reason": "工事不要で2人暮らしの食器＋フライパンまでまとめて洗える上位タンク式。QOLが爆上がり。", "price": 151000, "rating": null, "review_count": null, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f252069-kusatsu/cabinet/frp_goods/frp003/101709759.jpg", "item_url": "https://item.rakuten.co.jp/f252069-kusatsu/cv021/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF+%E9%A3%9F%E6%B4%97%E6%A9%9F+%E3%82%BF%E3%83%B3%E3%82%AF%E5%BC%8F/?ev=40&s=5"}, {"id": 13, "cat": "tech", "title": "JAPANNEXT 15.6型 4Kモバイルモニター", "item_name": "【ふるさと納税】液晶モニター(モバイルモニター) 15.6型ワイド　フルHD(1920×1080)タッチパネル対応_ モニター モバイルモニター 液晶モニター リファビッシュ ディスプレイ フルHD ワイド タッチパネル 家電 持ち運び 人気 おすすめ【1466946】", "shelf": "家電・永年", "reason": "カフェ・旅行先・別室でも持ち運べる軽量サブ画面。MacやスマホにUSB-C 1本で繋がる。", "price": 64000, "rating": 5.0, "review_count": 1, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f122386-isumi/cabinet/0561_1466946_01.jpg", "item_url": "https://item.rakuten.co.jp/f122386-isumi/1466946/", "search_url": "https://search.rakuten.co.jp/search/event/JAPANNEXT+%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/?ev=40&s=5"}, {"id": 14, "cat": "tech", "title": "JAPANNEXT 27〜28型 4Kモニター（USB-C給電）", "item_name": "【ふるさと納税】液晶モニター 31.5型ワイド 4K UHD(3840×2160) リファビッシュ品_ 液晶モニター ディスプレイ 31.5型 4K UHD ワイド 高解像度 PC リファビッシュ 家電 人気 おすすめ【1388549】", "shelf": "家電・永年", "reason": "自宅デスク用の大画面4Kモニター。USB-C 1本でPC充電しながら映像出力できて配線スッキリ。", "price": 128000, "rating": 4.0, "review_count": 2, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f122386-isumi/cabinet/1388549lp_01.jpg", "item_url": "https://item.rakuten.co.jp/f122386-isumi/1388549/", "search_url": "https://search.rakuten.co.jp/search/event/JAPANNEXT+4K+%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/?ev=40&s=5"}, {"id": 15, "cat": "tech", "title": "JAPANNEXT 高リフレッシュレート ゲーミングモニター", "item_name": "【ふるさと納税】ゲーミングモニター27型ワイド WQHD(2560x1440)165Hz対応リファビッシュ品_ ゲーミングモニター 液晶モニター ディスプレイ 27型 WQHD 165Hz ワイド 高速リフレッシュレート PC ゲーム リファビッシュ 人気 おすすめ【1466988】", "shelf": "家電・永年", "reason": "PS5や動画編集にも強い高画質・滑らか表示モデル。仕事にもゲームにも使える万能画面。", "price": 80000, "rating": 4.6, "review_count": 5, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f122386-isumi/cabinet/1466988lp_01.jpg", "item_url": "https://item.rakuten.co.jp/f122386-isumi/1466988/", "search_url": "https://search.rakuten.co.jp/search/event/JAPANNEXT+%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/?ev=40&s=5"}, {"id": 16, "cat": "tech", "title": "EIZO FlexScan 4Kモニター（国内生産）", "item_name": "【ふるさと納税】【国内生産】EIZO 37.5型曲面ウルトラワイドモニター FlexScan EV3895 ブラック_ 液晶 液晶モニター モニター パソコン pcモニター ゲーミングモニター USB Type-C 【1227142】", "shelf": "家電・永年", "reason": "石川県白山市の国内自社工場で作られるプロ仕様モニター。目の疲れにくさと耐久性が別格。", "price": 900000, "rating": 3.5, "review_count": 2, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f172103-hakusan/cabinet/1227142lp_01.jpg", "item_url": "https://item.rakuten.co.jp/f172103-hakusan/1227142/", "search_url": "https://search.rakuten.co.jp/search/event/EIZO+%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC/?ev=40&s=5"}, {"id": 17, "cat": "tech", "title": "VAIO / マウスコンピューター 国産ノートPC", "item_name": "【ふるさと納税】 VAIO F16（サテンシルバー） 家電 ノートパソコン ノートPC バイオ 16GBメモリ 512GB SSD Windows11 Pro 3年延長保証サポート 長野県 安曇野市", "shelf": "家電・永年", "reason": "長野県安曇野市・飯山市で製造される信頼の日本製PC。高額枠を一撃で使える実用品。", "price": 1130000, "rating": null, "review_count": null, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f202207-azumino/cabinet/04983632/11120693/11883189/f1130-1-56.jpg", "item_url": "https://item.rakuten.co.jp/f202207-azumino/f1130-1-56/", "search_url": "https://search.rakuten.co.jp/search/event/VAIO+%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/?ev=40&s=5"}, {"id": 18, "cat": "tech", "title": "ソニー ワイヤレスヘッドホン / オーディオ", "item_name": "【ふるさと納税】【THE FIRST TAKE 使用モデル】モニターヘッドホン SONY MDR-CD900ST_ SONY モニターヘッドホン MDR-CD900ST ソニー 有線 スタジオ 高音質【1117919】", "shelf": "家電・永年", "reason": "仕事集中・動画視聴・移動中まで毎日使える名機。国内拠点関連の返礼品として狙い目。", "price": 80000, "rating": 5.0, "review_count": 2, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f443417-hiji/cabinet/12518943/1117919_01.jpg", "item_url": "https://item.rakuten.co.jp/f443417-hiji/10000593/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%82%BD%E3%83%8B%E3%83%BC+%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3/?ev=40&s=5"}, {"id": 19, "cat": "pet", "title": "国産ペットシーツ 大容量パック", "item_name": "【ふるさと納税】 ★高評価★ ペットシーツ ネオシーツ 超吸収DX レギュラー/ワイド 2パック/4パック/8パック/スーパーワイド 4パック/8パック トイレ ペットシート 活性炭 カーボン 消臭 超吸収 犬 ペット 用品 コーチョー 富士市[sf002-089-367]", "shelf": "消耗品・長期", "reason": "子犬期はとにかく消費が激しい必須消耗品。ダンボールで届いて買い出しの手間が激減。", "price": 16000, "rating": 4.82, "review_count": 83, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f222101-fuji/cabinet/002/10537851/sf002-089-094-s-r.jpg", "item_url": "https://item.rakuten.co.jp/f222101-fuji/1481/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%9A%E3%83%83%E3%83%88%E3%82%B7%E3%83%BC%E3%83%84+%E5%A4%A7%E5%AE%B9%E9%87%8F/?ev=40&s=5"}, {"id": 20, "cat": "pet", "title": "国産無添加ドッグフード「うまか（UMAKA）」", "item_name": "【ふるさと納税】【犬猫用・ペット用】馬肉パーフェクトプラス 800g×1袋(80g×10本) ペットフード 犬猫 犬 猫 イヌ ネコ いぬ ねこ 馬肉ペットフード ドッグフード キャットフード 馬肉ペットフード おやつ 【ディアラ】[AKGU001] 8000円 8千円", "shelf": "常温 約1年", "reason": "九州産ブランド地鶏100%・人間が食べられる品質の国産フード。小粒でチワプーにも食べやすい。", "price": 8000, "rating": 5.0, "review_count": 2, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f142018-yokosuka/cabinet/item/akgu/akgu001.jpg", "item_url": "https://item.rakuten.co.jp/f142018-yokosuka/akgu001/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%81%86%E3%81%BE%E3%81%8B+%E3%83%89%E3%83%83%E3%82%B0%E3%83%95%E3%83%BC%E3%83%89/?ev=40&s=5"}, {"id": 21, "cat": "pet", "title": "国産無添加 鹿肉・馬肉 薄切りジャーキー", "item_name": "【ふるさと納税】高評価★4.8 愛犬の食いつき好評！ペット用 ジビエ 鹿肉 生肉 犬 犬用 カット肉 ミンチ 選べる 1kg 2kg 4kg 10kg 小分け 大容量 定期便 ペットフード 犬 猫 無添加 冷凍 森のジビエ for PET 岡山県西粟倉村 A-JK-J10A", "shelf": "常温 6ヶ月〜1年", "reason": "高タンパク・低カロリー＆香料着色料ゼロ。小さくちぎって子犬のしつけ・ご褒美に最高。", "price": 10000, "rating": 4.88, "review_count": 142, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f336432-nishiawakura/cabinet/06388955/07300362/imgrc0131625234.jpg", "item_url": "https://item.rakuten.co.jp/f336432-nishiawakura/furusaton-056/", "search_url": "https://search.rakuten.co.jp/search/event/%E7%8A%AC+%E9%B9%BF%E8%82%89+%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%AD%E3%83%BC+%E7%84%A1%E6%B7%BB%E5%8A%A0/?ev=40&s=5"}, {"id": 22, "cat": "pet", "title": "国産無添加 お魚おやつセット（マグロ・サケ等）", "item_name": "【ふるさと納税】《種類・配送が選べる》＜保存料・着色料 不使用＞愛犬用無添加ジャーキー(小袋50g or 大袋300g・3回定期便・6回定期便・12回定期便) 牛 豚 鶏 馬 魚 ジャーキー 犬 ドッグ ペット フード エサ おやつ ごはん 間食 ご褒美 ペット関係 【Nフードサービス】", "shelf": "常温 6ヶ月〜1年", "reason": "お肉以外のアレルギー対策＆DHA補給にも◎。国産魚だけで作った安心おやつ。", "price": 7000, "rating": 4.9, "review_count": 30, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f462250-aira/cabinet/img/a883_smn.jpg", "item_url": "https://item.rakuten.co.jp/f462250-aira/a883/", "search_url": "https://search.rakuten.co.jp/search/event/%E7%8A%AC+%E7%84%A1%E6%B7%BB%E5%8A%A0+%E3%81%8A%E3%82%84%E3%81%A4+%E9%AD%9A/?ev=40&s=5"}, {"id": 23, "cat": "pet", "title": "驚異の防臭袋 BOS（うんちが臭わない袋）", "item_name": "【ふるさと納税】臭わない袋BOS うんちが臭わない袋 ネコ用 SSサイズ 200枚入り(2個セット) 14000円 1万4000円 | ゴミ袋 防臭 生ゴミ ビニール袋 ペット 防臭袋 セット 小樽市 北海道 送料無料【年内配送】", "shelf": "消耗品・長期", "reason": "室内ゴミ箱でもお散歩でもマジで臭いが漏れない神袋。一度使うと手放せない必須アイテム。", "price": 14000, "rating": 4.91, "review_count": 11, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f012033-otaru/cabinet/kurilon/bh006_00_ny26.jpg", "item_url": "https://item.rakuten.co.jp/f012033-otaru/bh006/", "search_url": "https://search.rakuten.co.jp/search/event/BOS+%E9%98%B2%E8%87%AD%E8%A2%8B+%E7%8A%AC/?ev=40&s=5"}, {"id": 24, "cat": "pet", "title": "犬用 ウェットティッシュ＆ケア用品セット", "item_name": "【ふるさと納税】 キッチンペーパー 選べる 12箱 24箱 48箱 定期便 60組 エンボス加工 再生紙100％ ティッシュ キッチン用品 ペーパータオル 再生紙 キッチン ペーパー 日用品 生活用品 調理用品 調理 消耗品 おすすめ 人気 まとめ買い 香川県 丸亀市", "shelf": "消耗品・長期", "reason": "お散歩後の足拭き・お口周りに毎日使う消耗品。ノンアルコールで子犬の皮膚にも安心。", "price": 5000, "rating": 4.71, "review_count": 102, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f372021-marugame/cabinet/12097987/uchidasku1aa.jpg", "item_url": "https://item.rakuten.co.jp/f372021-marugame/53410354/", "search_url": "https://search.rakuten.co.jp/search/event/%E7%8A%AC+%E3%82%A6%E3%82%A7%E3%83%83%E3%83%88%E3%83%86%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5/?ev=40&s=5"}, {"id": 25, "cat": "pet", "title": "小型犬用 洗えるふかふかペットベッド", "item_name": "【ふるさと納税】【アンビエントラウンジジャパン】犬ペットラウンジ High グレー・キルトグレー（Sサイズ）※体重10kg未満の小型犬向け", "shelf": "ずっと使える", "reason": "チワプーがすっぽり収まる丸洗いOKベッド。お部屋のインテリアにも馴染むデザイン。", "price": 130000, "rating": 3.0, "review_count": 2, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f104493-minakami/cabinet/shohin/08540585/imgrc0081712335.jpg", "item_url": "https://item.rakuten.co.jp/f104493-minakami/10000145/", "search_url": "https://search.rakuten.co.jp/search/event/%E7%8A%AC+%E3%83%9A%E3%83%83%E3%83%88%E3%83%99%E3%83%83%E3%83%89+%E5%B0%8F%E5%9E%8B%E7%8A%AC/?ev=40&s=5"}, {"id": 26, "cat": "pet", "title": "国産陶器・食べやすい犬用フードボウル", "item_name": "【ふるさと納税】益子焼　猫のフードボウル　わかさま陶芸　伝統工芸品　猫　小型犬用　 電子レンジ可 食洗器可 手づくり（BJ011）", "shelf": "ずっと使える", "reason": "首に負担がかかりにくい高さ設計＆洗いやすい陶器製。長く使えるおしゃれ食器。", "price": 12000, "rating": 4.5, "review_count": 14, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f093424-mashiko/cabinet/10029163/bj011.jpg", "item_url": "https://item.rakuten.co.jp/f093424-mashiko/6025-30041089/", "search_url": "https://search.rakuten.co.jp/search/event/%E7%8A%AC+%E3%83%95%E3%83%BC%E3%83%89%E3%83%9C%E3%82%A6%E3%83%AB/?ev=40&s=5"}, {"id": 27, "cat": "tool", "title": "HARIO 耐熱ガラス製保存容器セット", "item_name": "【ふるさと納税】 HARIO 角型 保存容器6個セット［KST-2012-R］×2セット｜ ハリオ はりお 耐熱 ガラス 食器 保存容器 キッチン 日用品 キッチン用品 日本製 シンプル スタッキング グラタン皿 電子レンジ可 オーブン可 贈答 _BD32", "shelf": "ずっと使える", "reason": "フタをしたままレンジOK・食洗機OK・色移りニオイ移りなし。そのまま食卓に出せる神容器。", "price": 12000, "rating": 4.69, "review_count": 169, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f082040-koga/cabinet/hario2/5701-30076006x1-01.jpg", "item_url": "https://item.rakuten.co.jp/f082040-koga/5701-30007681/", "search_url": "https://search.rakuten.co.jp/search/event/HARIO+%E4%BF%9D%E5%AD%98%E5%AE%B9%E5%99%A8/?ev=40&s=5"}, {"id": 28, "cat": "tool", "title": "iwaki パック＆レンジ 耐熱ガラス保存容器", "item_name": "【ふるさと納税】【選べるサイズ】 HARIO フタがガラスのご飯釜 1〜3合［GNR-150-B-W］［GNR-200-B-W］｜ ハリオ 耐熱 ガラス キッチン 日用品 キッチン用品 日本製 おしゃれ かわいい おかゆ ご飯 ごはん釜 炊飯器 熱湯可 電子レンジ可 炊飯土鍋 _BE13_BE14", "shelf": "ずっと使える", "reason": "作り置き・残り物保存の王道。中身が一目で見えて冷蔵庫の中が一気に整う。", "price": 27000, "rating": 4.77, "review_count": 47, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f082040-koga/cabinet/hario2/5701-30061961-01c.jpg", "item_url": "https://item.rakuten.co.jp/f082040-koga/5701-30034120/", "search_url": "https://search.rakuten.co.jp/search/event/%E8%80%90%E7%86%B1%E3%82%AC%E3%83%A9%E3%82%B9+%E4%BF%9D%E5%AD%98%E5%AE%B9%E5%99%A8/?ev=40&s=5"}, {"id": 29, "cat": "tool", "title": "野田琺瑯（のだほうろう）保存容器セット", "item_name": "【ふるさと納税】 両手鍋 深型 鍋 ホーロー ホーロー鍋 〈 アットライズ 〉蓋つき ふた付き ホーロー両手鍋 ほうろう鍋 ガラス IH IH対応 18cm レトロ 料理 調理器具 琺瑯鍋 かわいい ガス対応 カレー鍋 パスタ鍋 両手 一人用 キッチン kit 奈良県 奈良市", "shelf": "ずっと使える", "reason": "そのまま直火にかけられる老舗ホーロー容器。カレーや味噌の保存でもニオイゼロで一生使える。", "price": 18000, "rating": 5.0, "review_count": 1, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f292010-nara/cabinet/11270652/12035139/r0604_01g.jpg", "item_url": "https://item.rakuten.co.jp/f292010-nara/r0604/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%9B%E3%83%BC%E3%83%AD%E3%83%BC+%E4%BF%9D%E5%AD%98%E5%AE%B9%E5%99%A8/?ev=40&s=5"}, {"id": 30, "cat": "tool", "title": "サーモス 真空断熱タンブラー・マグ（燕市）", "item_name": "【ふるさと納税】 名前入り水筒 600ml 水筒 名入れ サーモス THERMOS 軽量 240g 真空断熱 ステンレス ワンタッチ 食洗器対応 水分補給 JNL-S600 プレゼント 熊本県 水上村", "shelf": "ずっと使える", "reason": "氷が何時間も溶けず結露もしない。デスクワーク中も食事中も毎日使う鉄板アイテム。", "price": 33000, "rating": 5.0, "review_count": 2, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f435074-mizukami/cabinet/13124568/13137345/hri-001-r-s_01.jpg", "item_url": "https://item.rakuten.co.jp/f435074-mizukami/024-0609/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%82%B5%E3%83%BC%E3%83%A2%E3%82%B9+%E7%9C%9F%E7%A9%BA%E6%96%AD%E7%86%B1/?ev=40&s=5"}, {"id": 31, "cat": "tool", "title": "燕三条 ステンレスバット・ザル・ボウルセット", "item_name": "【ふるさと納税】ステンレスボウル&プレート&ザル 12点セット 燕三条製 アーネスト キズが目立ちにくいステンレス製 ボウル プレート ざる キッチンツール キッチン用品 調理器具 調理用品 [逸品物創]【031S009】", "shelf": "ずっと使える", "reason": "金属加工の聖地・燕三条製。錆びにくく歪まないから料理の下ごしらえが劇的に快適。", "price": 36000, "rating": 4.78, "review_count": 32, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f152048-sanjo/cabinet/sanjof/30000/imgrc0100573930.jpg", "item_url": "https://item.rakuten.co.jp/f152048-sanjo/031s009/", "search_url": "https://search.rakuten.co.jp/search/event/%E7%87%95%E4%B8%89%E6%9D%A1+%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9+%E3%83%90%E3%83%83%E3%83%88+%E3%82%B6%E3%83%AB/?ev=40&s=5"}, {"id": 32, "cat": "tool", "title": "バーミキュラ 無水調理鍋 / フライパン", "item_name": "【ふるさと納税】【選べる！カラー】バーミキュラ フライパン24cm深型（オーク／ウォールナット）＋専用リッド | フライパン バーミキュラ 調理器具 エナメル加工 キッチン用品 VERMICULAR 高級感 おしゃれ 人気 おすすめ 焼き料理 ヘルシー 長持ち", "shelf": "ずっと使える", "reason": "野菜の甘みが別次元になる一生モノの鋳物ホーロー鍋＆フライパン。結婚祝い級の満足度。", "price": 75000, "rating": 4.5, "review_count": 12, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f231002-nagoya/cabinet/frp_goods/frp039/26343631.jpg", "item_url": "https://item.rakuten.co.jp/f231002-nagoya/bg016/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%90%E3%83%BC%E3%83%9F%E3%82%AD%E3%83%A5%E3%83%A9/?ev=40&s=5"}, {"id": 33, "cat": "tool", "title": "岐阜県関市 高級包丁（ツヴィリング / 貝印）", "item_name": "【ふるさと納税】【明治6年創業 三星刃物 公式】【和NAGOMI】三徳包丁 刃渡り180mm 肉 魚 野菜 包丁 三徳 高品質 万能包丁 ナイフ 日本製 職人 関市 ギフト 贈り物 メーカー直送 包丁 ステンレス", "shelf": "ずっと使える", "reason": "刃物の名産地・関市のプロ仕様包丁。トマトがスッと切れるだけで料理のストレスが消える。", "price": 38000, "rating": 4.74, "review_count": 430, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f212059-seki/cabinet/12883504/10000418_s1.jpg", "item_url": "https://item.rakuten.co.jp/f212059-seki/10000418/", "search_url": "https://search.rakuten.co.jp/search/event/%E9%96%A2%E5%B8%82+%E5%8C%85%E4%B8%81/?ev=40&s=5"}, {"id": 34, "cat": "tool", "title": "真空パック機・フードシーラー", "item_name": "【ふるさと納税】スリム フードシーラー YAMAZEN 専用袋付き YVE-095(H) グレー おしゃれ 真空パック機 真空パック フードパック 密封 熱 シーラー 調理 家電 キッチン キッチン用品 調理用品 調理器具 調理家電 山善 岐阜県 中津川市 F4N-3171", "shelf": "ずっと使える", "reason": "冷凍グルメやまとめ買い食材を真空保存して鮮度3〜5倍長持ち。ふるさと納税と相性抜群。", "price": 26000, "rating": 4.5, "review_count": 2, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f212067-nakatsugawa/cabinet/10963210/212067_53390031_0.jpg", "item_url": "https://item.rakuten.co.jp/f212067-nakatsugawa/10001307/", "search_url": "https://search.rakuten.co.jp/search/event/%E7%9C%9F%E7%A9%BA%E3%83%91%E3%83%83%E3%82%AF%E6%A9%9F/?ev=40&s=5"}, {"id": 35, "cat": "daily", "title": "トイレットペーパー 2倍〜3倍巻き 大容量", "item_name": "【ふるさと納税】トイレットペーパー ダブル スコッティ フラワーパック 3倍長持ちトイレットロール 香りつき ダブル 75m×4ロール | トイレットペーパー 8ロール 16ロール 24ロール 48ロール 3倍巻き 長持ち ストック 防災 備蓄 日用品 必需品 埼玉県 草加市", "shelf": "消耗品・長期", "reason": "交換回数が1/3に減って買い出しも不要。確実に使い切るハズレ率0%の王道消耗品。", "price": 6500, "rating": 4.78, "review_count": 2630, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f112216-soka/cabinet/image/crecia/r_p03c6003_00.jpg", "item_url": "https://item.rakuten.co.jp/f112216-soka/56710310/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%88%E3%82%A4%E3%83%AC%E3%83%83%E3%83%88%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC+3%E5%80%8D%E5%B7%BB%E3%81%8D/?ev=40&s=5"}, {"id": 36, "cat": "daily", "title": "ボックスティッシュ 60箱セット（四国中央市）", "item_name": "【ふるさと納税】ランキング1位獲得! _クラリスボックスティッシュ(1箱220組(440枚))(30箱～)_ ティッシュ ティッシュペーパー 日用品 常備品 生活用品 まとめ買い【配送不可地域：離島・沖縄県】【G1256759】", "shelf": "消耗品・長期", "reason": "紙のまち・四国中央市の定番60箱。半年〜1年買わなくて済む最強の家計節約枠。", "price": 10900, "rating": 4.59, "review_count": 2262, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f092088-oyama/cabinet/1256759mt_lp_01.jpg", "item_url": "https://item.rakuten.co.jp/f092088-oyama/1256759/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%86%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5+60%E7%AE%B1/?ev=40&s=5"}, {"id": 37, "cat": "daily", "title": "キッチンペーパー 大容量パック", "item_name": "【ふるさと納税】【年内配送 12/20迄】牛タン 暴れ盛り 500g ～ 3kg 厚切り 薄切り 総合1位 訳あり 牛たん 塩たん 食べ比べ セット タン塩 肉 定期便 3ヶ月 6ヶ月 サイズ不揃い 小分け 冷凍 焼肉 年末年始 お正月 牛肉 高評価 BBQ 最短翌日発送 年内配送 送料無料 歳末", "shelf": "消耗品・長期", "reason": "料理・油拭き・掃除まで毎日ガンガン使える必需品。かさばるから自宅配送が最高。", "price": 8000, "rating": 4.44, "review_count": 8971, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f272132-izumisano/cabinet/f-item29/g5571-2r_1_1203_1.jpg", "item_url": "https://item.rakuten.co.jp/f272132-izumisano/020c214/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC/?ev=40&s=5"}, {"id": 38, "cat": "daily", "title": "洗濯洗剤・柔軟剤 詰め替え大容量セット", "item_name": "【ふるさと納税】【年内配送】ライオン NANOX one ナノックスワン 洗浄プラス シトラスソープの香り ( 選べる : 本体 600g 詰替え765g 1080g 1530g ) セット 洗濯洗剤 液体洗剤 衣類用洗剤 洗剤 抗菌 部屋干し 日用品 消耗品 掃除用品 生活用品 LION おすすめ 千葉県 市原市", "shelf": "消耗品・長期", "reason": "重たくて買うのが面倒な洗剤を玄関まで届けてもらえる。毎日使うから100%消費。", "price": 10000, "rating": 4.62, "review_count": 146, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f122190-ichihara/cabinet/ic023/one/ic23-001-01-oya-r-12.jpg", "item_url": "https://item.rakuten.co.jp/f122190-ichihara/56890194/", "search_url": "https://search.rakuten.co.jp/search/event/%E6%B4%97%E6%BF%AF%E6%B4%97%E5%89%A4+%E5%A4%A7%E5%AE%B9%E9%87%8F/?ev=40&s=5"}, {"id": 39, "cat": "daily", "title": "食洗機用洗剤・食器用洗剤 まとめ買い", "item_name": "【ふるさと納税】【選べるセット】関孫六 オールステンレス「匠創」三徳＆ペティセット・三徳＆ペティ＆セラミックシャープナーセット 〜三徳包丁165mm ペティナイフ120mm 一体型 包丁セット 砥石 包丁研ぎ 貝印 おしゃれ キッチン用品 調理器具 よく切れる", "shelf": "消耗品・長期", "reason": "小型食洗機とセットで揃えておけば当分買わなくてOK。ストックしやすい消耗品。", "price": 22000, "rating": 4.39, "review_count": 193, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f212059-seki/cabinet/12883504/10000223_s1.jpg", "item_url": "https://item.rakuten.co.jp/f212059-seki/10000223/", "search_url": "https://search.rakuten.co.jp/search/event/%E9%A3%9F%E6%B4%97%E6%A9%9F+%E6%B4%97%E5%89%A4/?ev=40&s=5"}, {"id": 40, "cat": "daily", "title": "サランラップ・フリーザーバッグ詰め合わせ", "item_name": "【ふるさと納税】訳あり 蒲焼き 穴子 切り落とし 500g 冷凍 お試し 県産 訳アリ アナゴ 規格外 不揃い あなご 調理済み レンジでチン レンチン 冷凍食品 穴子丼 魚介類 海産 おつまみ おかず 惣菜 宮城 塩竈市 塩釜 三晃食品 SDGs応援品", "shelf": "消耗品・長期", "reason": "冷凍保存や電子レンジに毎日使うキッチンの必需品。腐らないので何本あっても安心。", "price": 7000, "rating": 3.36, "review_count": 97, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f042030-shiogama/cabinet/10986479/sh00006_sku_2.jpg", "item_url": "https://item.rakuten.co.jp/f042030-shiogama/sh00006/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%82%B5%E3%83%A9%E3%83%B3%E3%83%A9%E3%83%83%E3%83%97/?ev=40&s=5"}, {"id": 41, "cat": "daily", "title": "45L ゴミ袋 大容量パック", "item_name": "【ふるさと納税】防災セット ★4.5以上【防災士厳選】防災グッズ 防災バッグ 防災 防災リュック ＼総販売数120万セット突破！／ 緊急防水ドライバッグ セット 17点 24点 31点 / 水 トイレ 防災用品 備蓄 備え 避難 災害 非常袋 / 小浜市 / 岸田産業 [BFDJ003]", "shelf": "消耗品・長期", "reason": "絶対に毎日使うのに買うと地味に面倒な消耗品。5千円〜1万円の端数調整にも完璧。", "price": 19000, "rating": 4.54, "review_count": 50, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f182044-obama/cabinet/item/bfdj/bfdj003-mlt.jpg", "item_url": "https://item.rakuten.co.jp/f182044-obama/a-109002/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%82%B4%E3%83%9F%E8%A2%8B+45L+%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E7%B4%8D%E7%A8%8E/?ev=40&s=5"}, {"id": 42, "cat": "daily", "title": "富士山の天然水 ミネラルウォーター定期便", "item_name": "【ふるさと納税】【最短当日発送】【25日入金確認分まで年内配送】3年連続 総合1位 ホタテ 訳あり 4個まで選び放題 ( ふるさと納税 ほたて 訳あり 帆立 刺身 ふるさと 定期便 わけあり ホタテ貝柱 貝 人気 不揃い ランキング 海鮮 魚介 貝柱 冷凍 北海道 別海町 年内配送 )", "shelf": "常温 1〜2年", "reason": "定期便なら置き場所を圧迫せず毎月玄関に届く。防災備蓄も兼ねられる鉄板。", "price": 8500, "rating": 4.84, "review_count": 32312, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f016918-betsukai/cabinet/07065206/maruhiro/imgrc0125605367.jpg", "item_url": "https://item.rakuten.co.jp/f016918-betsukai/be018-0054/", "search_url": "https://search.rakuten.co.jp/search/event/%E6%B0%B4+%E5%AE%9A%E6%9C%9F%E4%BE%BF/?ev=40&s=5"}, {"id": 43, "cat": "daily", "title": "強炭酸水 ケース定期便", "item_name": "【ふるさと納税】＼35本カートン／ 新登場！シリカ ふるさと納税限定 すぐ届く VOX 強炭酸水 35本 500ml ラベルレス フレーバー ストレート レモン シリカ 1箱 2箱 3箱 105本 大容量 炭酸水 割り材 高評価 6000円以内 年内配送 年内発送（クラウドファンディング対象）", "shelf": "常温 約6ヶ月", "reason": "そのまま飲んでもお酒の割り材にも最高。重たいケースを運ばなくていいのが神。", "price": 5800, "rating": 4.7, "review_count": 1311, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f192023-fujiyoshida/cabinet/09024626/09024628/f181-087-251-s-r-2.jpg", "item_url": "https://item.rakuten.co.jp/f192023-fujiyoshida/f181-001/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%BC%B7%E7%82%AD%E9%85%B8%E6%B0%B4+%E5%AE%9A%E6%9C%9F%E4%BE%BF/?ev=40&s=5"}, {"id": 44, "cat": "daily", "title": "今治タオル バスタオル＆フェイスタオル一式", "item_name": "【ふるさと納税】 今治タオル ふわふわ 贅沢 バスタオル 2〜4枚セット＜オフホワイト ライトブラウン ミストグレー＞ヒオリエ 【I001130】 今治 タオル・バスタオルセット 今治バスタオル 吸水バスタオル ブランドタオル ブランドバスタオル 今治タオルふるさと納税", "shelf": "ずっと使える", "reason": "ホテル仕様の吸水力と肌触り。家のタオルを全部今治に入れ替えると毎日ちょっと幸せ。", "price": 20500, "rating": 4.72, "review_count": 651, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f382027-imabari/cabinet/syashin1/10279645/12648268/fbath_01.jpg", "item_url": "https://item.rakuten.co.jp/f382027-imabari/i001130/", "search_url": "https://search.rakuten.co.jp/search/event/%E4%BB%8A%E6%B2%BB%E3%82%BF%E3%82%AA%E3%83%AB+%E3%83%90%E3%82%B9%E3%82%BF%E3%82%AA%E3%83%AB/?ev=40&s=5"}, {"id": 45, "cat": "daily", "title": "ご当地温泉の素・入浴剤・バスソルト大容量", "item_name": "【ふるさと納税】薬用オリーブの湯　＜薬用液体入浴剤＞2本セット(1本500ml） 美容 　お届け：入金確認後、約2週間〜1ヶ月でお届けします。", "shelf": "常温 長期", "reason": "1日の疲れをリセットできる温泉気分。常温で長持ち＆2人で毎日楽しめる。", "price": 15000, "rating": 4.73, "review_count": 215, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f332127-setouchi/cabinet/d_202004/57350725_01_web_s.jpg", "item_url": "https://item.rakuten.co.jp/f332127-setouchi/57350725/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%85%A5%E6%B5%B4%E5%89%A4/?ev=40&s=5"}, {"id": 46, "cat": "daily", "title": "国産歯ブラシ・オーラルケアまとめ買い", "item_name": "【ふるさと納税】LION ハミガキ NONIO×システマ使い比べセット 日用品 ふるさと納税● | ライオン 歯みがき NONIO 使い比べセット ライオン小田原工場 オーラルケアブランド　殺菌 ステインオフ ライオンブランド 神奈川県 小田原市", "shelf": "消耗品・長期", "reason": "月1交換する必需品をまとめてストック。端数調整にも使いやすくムダゼロ。", "price": 12500, "rating": 4.7, "review_count": 125, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f142069-odawara/cabinet/frp_goods/frp002/25679544.jpg", "item_url": "https://item.rakuten.co.jp/f142069-odawara/79-944/", "search_url": "https://search.rakuten.co.jp/search/event/%E6%AD%AF%E3%83%96%E3%83%A9%E3%82%B7/?ev=40&s=5"}, {"id": 47, "cat": "frozen", "title": "福岡県飯塚市 鉄板焼デミソースハンバーグ20個", "item_name": "【ふるさと納税】＼総合ランキング1位獲得／累計4000万個突破 鉄板焼ハンバーグ デミソース 10個〜20個 温めるだけ 福岡 飯塚 冷凍 小分け 大容量 ハンバーグ 肉 牛 簡単調理 特製 湯煎 人気 お試し", "shelf": "冷凍 約2ヶ月", "reason": "累計4,000万個突破の楽天総合1位常連。湯煎するだけでふわふわ本格ハンバーグが完成。", "price": 14000, "rating": 4.7, "review_count": 21923, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f402052-iizuka/cabinet/yoshiura/a-848_skuss.jpg", "item_url": "https://item.rakuten.co.jp/f402052-iizuka/10000315/", "search_url": "https://search.rakuten.co.jp/search/event/%E9%A3%AF%E5%A1%9A%E5%B8%82+%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%82%B0/?ev=40&s=5"}, {"id": 48, "cat": "frozen", "title": "北海道産 冷凍ホタテ貝柱 1kg（個包装・大粒）", "item_name": "【ふるさと納税】【最短当日発送】【25日入金確認分まで年内配送】3年連続 総合1位 ホタテ 訳あり 4個まで選び放題 ( ふるさと納税 ほたて 訳あり 帆立 刺身 ふるさと 定期便 わけあり ホタテ貝柱 貝 人気 不揃い ランキング 海鮮 魚介 貝柱 冷凍 北海道 別海町 年内配送 )", "shelf": "冷凍 約1年", "reason": "冷凍で1年持つ＆1粒ずつ使えてお刺身・バター焼き・パスタまで全部プロの味。", "price": 8500, "rating": 4.84, "review_count": 32312, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f016918-betsukai/cabinet/07065206/maruhiro/imgrc0125605367.jpg", "item_url": "https://item.rakuten.co.jp/f016918-betsukai/be018-0054/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%8C%97%E6%B5%B7%E9%81%93+%E3%83%9B%E3%82%BF%E3%83%86+%E5%86%B7%E5%87%8D/?ev=40&s=5"}, {"id": 49, "cat": "frozen", "title": "北海道産 いくら醤油漬け 小分けパック", "item_name": "【ふるさと納税】【12月20日決済完了分まで年内発送】＼総合1位常連／高評価 4.76 ふるさと納税 いくら いくら醤油漬け 200g / 400g / 800g / 1.6kg / 2.4kg 200g パック 醤油漬け 海鮮 鮭 イクラ 小分け ふるさと ランキング 人気 ギフト ふるさと納税 北海道 白糠町", "shelf": "冷凍 約6ヶ月", "reason": "小分けだから食べたい分だけ解凍して贅沢いくら丼。お正月や記念日にも最高。", "price": 16000, "rating": 4.75, "review_count": 12065, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f016683-shiranuka/cabinet/8700-30009172.jpg", "item_url": "https://item.rakuten.co.jp/f016683-shiranuka/8700-30009172/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%8C%97%E6%B5%B7%E9%81%93+%E3%81%84%E3%81%8F%E3%82%89+%E5%B0%8F%E5%88%86%E3%81%91/?ev=40&s=5"}, {"id": 50, "cat": "frozen", "title": "九州産 うなぎ蒲焼 個包装セット", "item_name": "【ふるさと納税】総合1位・ジャンル1位【内容量・発送時期が選べる】九州産うなぎ蒲焼 国産 うなぎ 蒲焼き 3尾 4尾 6尾 鰻蒲焼き 蒲焼き うなぎ蒲焼き 国産うなぎ 特上うなぎ 上うなぎ 小分け パック ランキング 冬うなぎ おすすめ 人気 鰻楽 宮崎県 宮崎市 宮崎 ふるさと", "shelf": "冷凍 約6ヶ月", "reason": "外で食べると1人4〜5千円する国産うなぎが湯煎5分。2人で贅沢ディナーに。", "price": 15000, "rating": 4.8, "review_count": 15070, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f452017-miyazaki/cabinet/img/09794991/m040-gentei/m040-011-us-2612up.jpg", "item_url": "https://item.rakuten.co.jp/f452017-miyazaki/m040-001/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%81%86%E3%81%AA%E3%81%8E+%E8%92%B2%E7%84%BC+%E5%86%B7%E5%87%8D/?ev=40&s=5"}, {"id": 51, "cat": "frozen", "title": "仙台 厚切り牛タン 味付け小分けパック", "item_name": "【ふるさと納税】 年内発送 牛タン 厚切り (300g～2kg) 訳あり 小分け 選べる 配送月 定期便 2～12回 塩タン 旨塩牛タン お米と相性抜群 スピード発送 牛肉 肉 焼肉 牛たん 牛タン寿司 最短発送 高評価 人気 大崎市 古川ミート おせち お正月 大晦日 年末年始 年内配送 復刻", "shelf": "冷凍 約6ヶ月", "reason": "フライパンで焼くだけで仙台の名店クオリティ。小分けパックで使い勝手抜群。", "price": 9000, "rating": 4.35, "review_count": 336, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f042153-osaki/cabinet/13189360/fm023-sku_item6a.jpg", "item_url": "https://item.rakuten.co.jp/f042153-osaki/10000273/", "search_url": "https://search.rakuten.co.jp/search/event/%E4%BB%99%E5%8F%B0+%E7%89%9B%E3%82%BF%E3%83%B3+%E5%8E%9A%E5%88%87%E3%82%8A/?ev=40&s=5"}, {"id": 52, "cat": "frozen", "title": "博多 もつ鍋セット（スープ＆麺付き）", "item_name": "【ふるさと納税】1位獲得 高評価4.57 ＜選べる容量・発送月・国産牛もつ鍋セット＞ 国産牛もつ鍋 6人前 / 8人前 / 10人前 / 12人前 国産牛もつ鍋（醤油味 / みそ味 / 醤油味＆みそ味） / 水炊きセット もつ鍋 モツ鍋 水炊き 鍋料理 お鍋 牛もつ ホルモン ちゃんぽん麺 冷凍", "shelf": "冷凍 約3〜6ヶ月", "reason": "キャベツとニラを足すだけで本場博多のもつ鍋パーティ。冬に冷凍庫にあると最高。", "price": 8000, "rating": 4.59, "review_count": 2841, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f403849-onga/cabinet/kamei/015-0985_00r04.jpg", "item_url": "https://item.rakuten.co.jp/f403849-onga/015-0123/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%8D%9A%E5%A4%9A+%E3%82%82%E3%81%A4%E9%8D%8B/?ev=40&s=5"}, {"id": 53, "cat": "frozen", "title": "天然マグロ ねぎとろ 小分けパック", "item_name": "【ふるさと納税】 総合1位獲得! 選べる 発送時期 回数 天然まぐろ使用 ねぎとろ(100g×15袋) 1回 3回 6回 [Umios オーシャン 静岡県 吉田町 22424647] 小分け ねぎとろ ネギトロ ネギトロ丼 定期便 まぐろたたき 天然 まぐろ マグロ 鮪 ねぎとろ ネギとろ 高評価 大容量◎", "shelf": "冷凍 約1〜3ヶ月", "reason": "流水5分で解凍できて即ねぎとろ丼。忙しい日のランチ・夜食に重宝する定番。", "price": 9700, "rating": 4.75, "review_count": 7341, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f224243-yoshida/cabinet/2026/22424647.jpg", "item_url": "https://item.rakuten.co.jp/f224243-yoshida/1105940/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%81%AD%E3%81%8E%E3%81%A8%E3%82%8D+%E5%B0%8F%E5%88%86%E3%81%91/?ev=40&s=5"}, {"id": 54, "cat": "frozen", "title": "宮崎牛 / 佐賀牛 切り落とし・焼肉用 小分け", "item_name": "【ふるさと納税】 ＼総合1位獲得／ 近江牛 入り 合挽き ハンバーグ 6kg 3kg 2kg 1kg 淡路島産 玉ねぎ 近江牛 使用 合挽き 近江牛 200g/30個15個10個5個 選べる容量 個包装 和牛 牛肉 冷凍 黒毛和牛 豚肉 ポーク ランキング 日本三大和牛 滋賀県 竜王町 ふるさと納税限度額", "shelf": "冷凍 約2〜3ヶ月", "reason": "ブランド黒毛和牛が小分けトレーで届くから、すき焼き・牛丼・焼肉にすぐ使える。", "price": 8000, "rating": 4.73, "review_count": 14103, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f253847-ryuo/cabinet/10695566/imgrc0110866056.jpg", "item_url": "https://item.rakuten.co.jp/f253847-ryuo/rm001/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%AE%AE%E5%B4%8E%E7%89%9B+%E5%88%87%E3%82%8A%E8%90%BD%E3%81%A8%E3%81%97/?ev=40&s=5"}, {"id": 55, "cat": "frozen", "title": "宇都宮 / 浜松 ご当地冷凍餃子 100個クラス", "item_name": "【ふるさと納税】【選べる内容量】餃子専門店 宇都宮 悟空 肉餃子｜餃子 冷凍餃子 冷凍 ぎょうざ ギョーザ 惣菜 中華 冷凍食品 焼き餃子 肉たっぷり餃子 国産豚肉 豚肉 国産野菜 国産 もちもち餃子 人気 名物 行列 グルメ おかず おつまみ 簡単 小分け セット", "shelf": "冷凍 約3〜6ヶ月", "reason": "冷凍のまま焼くだけでパリッとジューシー。2人暮らしのメインおかずに何日も活躍。", "price": 13000, "rating": 4.75, "review_count": 253, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f092011-utsunomiya/cabinet/goku/imgrc0145758808.jpg", "item_url": "https://item.rakuten.co.jp/f092011-utsunomiya/60307-40006340/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%86%B7%E5%87%8D+%E9%A4%83%E5%AD%90+100%E5%80%8B/?ev=40&s=5"}, {"id": 56, "cat": "frozen", "title": "博多 辛子明太子 小分け・チューブタイプ", "item_name": "【ふるさと納税】＼総合ランキング1位獲得／累計4000万個突破 鉄板焼ハンバーグ デミソース 10個〜20個 温めるだけ 福岡 飯塚 冷凍 小分け 大容量 ハンバーグ 肉 牛 簡単調理 特製 湯煎 人気 お試し", "shelf": "冷凍 約3〜6ヶ月", "reason": "解凍してご飯にも明太パスタにも。小分けやチューブなら手も汚れず長持ち。", "price": 14000, "rating": 4.7, "review_count": 21923, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f402052-iizuka/cabinet/yoshiura/a-848_skuss.jpg", "item_url": "https://item.rakuten.co.jp/f402052-iizuka/10000315/", "search_url": "https://search.rakuten.co.jp/search/event/%E6%98%8E%E5%A4%AA%E5%AD%90+%E5%B0%8F%E5%88%86%E3%81%91+%E5%86%B7%E5%87%8D/?ev=40&s=5"}, {"id": 57, "cat": "frozen", "title": "北海道産 塩銀鮭 切り身 2kg（個包装）", "item_name": "【ふるさと納税】 【 楽天限定 】 ＼総合1位獲得／ 訳あり 厚切り 塩銀鮭 切り身 1kg 2kg 3kg 定期便 【選べる内容量】 人気 鮭 さけ しゃけ サーモン 魚 魚介類 魚介 魚貝 水産 海鮮 海産物 冷凍 厚切 肉 厚 塩鮭 銀鮭 ふるさと 送料無料 切身 規格外 千葉県 銚子市 東洋", "shelf": "冷凍 約6ヶ月", "reason": "脂のりが段違いの厚切り鮭。焼くだけで朝ごはんも夜ごはんも一気に格上げ。", "price": 9000, "rating": 4.71, "review_count": 7163, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f122025-choshi/cabinet/09830770/imgrc0109866478.jpg", "item_url": "https://item.rakuten.co.jp/f122025-choshi/ct-002/", "search_url": "https://search.rakuten.co.jp/search/event/%E9%8A%80%E9%AE%AD+%E5%88%87%E3%82%8A%E8%BA%AB/?ev=40&s=5"}, {"id": 58, "cat": "frozen", "title": "全国有名店 冷凍ご当地ラーメン・つけ麺セット", "item_name": "【ふるさと納税】【京都本家第一旭】行列店のラーメンセット 4食～12食｜京都 行列店 有名店 レビュー高評価 人気セット ［ 京都 老舗 醤油ラーメン 具材付き 人気 おすすめ 麺 お取り寄せ 通販 送料無料 ふるさと納税 ］", "shelf": "冷凍 約3〜6ヶ月", "reason": "行列店の生麺＆ストレートスープを家で再現。深夜に食べたくなるご褒美ストック。", "price": 14000, "rating": 4.82, "review_count": 65, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f261009-kyoto/cabinet/frp_goods/frp051/103082190.jpg", "item_url": "https://item.rakuten.co.jp/f261009-kyoto/b-ue01/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%86%B7%E5%87%8D+%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3+%E5%90%8D%E5%BA%97/?ev=40&s=5"}, {"id": 59, "cat": "frozen", "title": "窯焼き冷凍ナポリピザ / こだわりベーグル", "item_name": "【ふるさと納税】 ＼リピーター続出／ ベーグル 6種 選べる 容量 8~36個 冷凍 パン 小麦 米粉 国産 ヘルシー 米粉パン 米粉ベーグル 冷凍パン 冷凍ベーグル パンセット 詰め合わせ 食べ比べ 個包装 お試し ヘルシー 朝食 おやつ 大阪府 松原市", "shelf": "冷凍 約3〜6ヶ月", "reason": "トースターで数分焼くだけでカフェ気分。休日のブランチや夜食に最高。", "price": 5000, "rating": 4.6, "review_count": 40, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f272175-matsubara/cabinet/henreihin/10756179/10999451/imgrc0117929195.jpg", "item_url": "https://item.rakuten.co.jp/f272175-matsubara/nikkou39-41/", "search_url": "https://search.rakuten.co.jp/search/event/%E5%86%B7%E5%87%8D+%E3%83%94%E3%82%B6+%E3%83%99%E3%83%BC%E3%82%B0%E3%83%AB/?ev=40&s=5"}, {"id": 60, "cat": "frozen", "title": "沖縄ブルーシール / 北海道ジェラート アイス", "item_name": "【ふるさと納税】ブルーシール アイス ギフト 12種 選べる個数（6個～36個）【高評価 ★4.59】| ブルーシールアイス ブルーシールアイスクリーム 送料無料 ジェラート 沖縄県 バースデー 贈り物 プレゼント 誕生日 カップ 詰め合わせ バラエティ スイーツ", "shelf": "冷凍 長期", "reason": "アイスは賞味期限がないレベルで保存OK。お風呂上がりに2人で選べる楽しみ。", "price": 13000, "rating": 4.59, "review_count": 875, "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f472085-urasoe/cabinet/item01/ak30mp_sku00r.jpg", "item_url": "https://item.rakuten.co.jp/f472085-urasoe/ak08-r/", "search_url": "https://search.rakuten.co.jp/search/event/%E3%83%96%E3%83%AB%E3%83%BC%E3%82%B7%E3%83%BC%E3%83%AB+%E3%82%A2%E3%82%A4%E3%82%B9/?ev=40&s=5"}];
+const CATS = {"long": {"label": "1年以上保存・ご当地缶詰", "short": "🥫 1年以上保存", "color": "#b45309"}, "tech": {"label": "小型食洗機・モニター・家電", "short": "🖥️ 食洗機・家電", "color": "#1d4ed8"}, "pet": {"label": "チワプー用 ペット用品", "short": "🐶 ワンちゃん用", "color": "#be185d"}, "tool": {"label": "ずっと使える保存器具・キッチン", "short": "🍳 保存器具", "color": "#047857"}, "daily": {"label": "まず買ってOKな生活消耗品", "short": "🧻 生活消耗品", "color": "#4338ca"}, "frozen": {"label": "美味しいご当地冷凍グルメ", "short": "🥩 冷凍グルメ", "color": "#dc2626"}};
+const STORE_KEY = 'furusato_2026_picks_v1';
+
+let picked = new Set();
+try {
+  const arr = JSON.parse(localStorage.getItem(STORE_KEY) || '[]');
+  if (Array.isArray(arr)) picked = new Set(arr);
+} catch(e) {}
+
+let activeCat = 'all';
+let searchTerm = '';
+let sortMode = 'default';
+
+const grid = document.getElementById('grid');
+const favTab = document.getElementById('favTab');
+const pickCountEl = document.getElementById('pickCount');
+const pickTotalEl = document.getElementById('pickTotal');
+const toast = document.getElementById('toast');
+
+function savePicks() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify([...picked])); } catch(e) {}
+}
+
+function fmtYen(n) {
+  if (n == null) return '楽天で確認';
+  return '¥' + Number(n).toLocaleString();
+}
+
+function escapeHtml(s) {
+  return String(s || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+
+function updateDock() {
+  let cnt = 0, sum = 0;
+  ITEMS.forEach(it => {
+    if (picked.has(it.id)) {
+      cnt++;
+      if (it.price) sum += Number(it.price);
+    }
+  });
+  pickCountEl.textContent = cnt;
+  pickTotalEl.textContent = '¥' + sum.toLocaleString();
+  favTab.textContent = '❤️ 選んだもの (' + cnt + ')';
+}
+
+function render() {
+  let list = ITEMS.filter(it => {
+    if (activeCat === 'picked') return picked.has(it.id);
+    if (activeCat !== 'all' && it.cat !== activeCat) return false;
+    if (searchTerm) {
+      const hay = (it.title + ' ' + it.item_name + ' ' + it.reason + ' ' + it.shelf).toLowerCase();
+      if (!hay.includes(searchTerm)) return false;
+    }
+    return true;
+  });
+
+  if (sortMode === 'price_asc') list.sort((a, b) => (a.price || 9999999) - (b.price || 9999999));
+  else if (sortMode === 'price_desc') list.sort((a, b) => (b.price || 0) - (a.price || 0));
+  else if (sortMode === 'rating') list.sort((a, b) => (parseFloat(b.rating) || 0) - (parseFloat(a.rating) || 0));
+
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty">該当するアイテムがありません。別のカテゴリやキーワードをお試しください。</div>';
+    return;
+  }
+
+  grid.innerHTML = list.map(it => {
+    const isPicked = picked.has(it.id);
+    const meta = CATS[it.cat] || { short: '', color: '#334155' };
+    const ratingHtml = it.rating
+      ? `<span class="rating">★${escapeHtml(it.rating)}${it.review_count ? ' (' + Number(it.review_count).toLocaleString() + '件)' : ''}</span>`
+      : '';
+    const imgHtml = it.image_url
+      ? `<img src="${escapeHtml(it.image_url)}" alt="${escapeHtml(it.title)}" loading="lazy" referrerpolicy="no-referrer">`
+      : `<div style="display:flex;align-items:center;justify-content:center;height:100%;font-size:32px;">🎁</div>`;
+    return `
+      <article class="card${isPicked ? ' picked' : ''}" data-id="${it.id}">
+        <div class="thumb-wrap">
+          ${imgHtml}
+          <span class="num-badge">#${String(it.id).padStart(2, '0')}</span>
+          <span class="shelf-badge">${escapeHtml(it.shelf)}</span>
+        </div>
+        <div class="card-body">
+          <div class="cat-tag" style="color:${meta.color}">${escapeHtml(meta.short)}</div>
+          <h2 class="card-title">${escapeHtml(it.title)}</h2>
+          <div class="rakuten-name">${escapeHtml(it.item_name)}</div>
+          <div class="price-row">
+            <div class="price">${fmtYen(it.price)}<small>寄附めやす</small></div>
+            ${ratingHtml}
+          </div>
+          <div class="reason"><b>おすすめ理由：</b>${escapeHtml(it.reason)}</div>
+          <div class="card-btns">
+            <button class="btn btn-pick" type="button" data-pick="${it.id}">${isPicked ? '❤️ 選んだ！' : '🤍 ほしい！'}</button>
+            <a class="btn btn-rakuten" href="${escapeHtml(it.item_url)}" target="_blank" rel="noopener">楽天で見る ↗</a>
+          </div>
+          <a class="alt-link" href="${escapeHtml(it.search_url)}" target="_blank" rel="noopener">このカテゴリの別候補も見る</a>
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+grid.addEventListener('click', e => {
+  const btn = e.target.closest('[data-pick]');
+  if (!btn) return;
+  const id = Number(btn.dataset.pick);
+  if (picked.has(id)) picked.delete(id); else picked.add(id);
+  savePicks();
+  updateDock();
+  render();
+});
+
+document.getElementById('tabs').addEventListener('click', e => {
+  const t = e.target.closest('.tab');
+  if (!t) return;
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  t.classList.add('active');
+  activeCat = t.dataset.cat;
+  render();
+});
+
+document.getElementById('search').addEventListener('input', e => {
+  searchTerm = e.target.value.trim().toLowerCase();
+  render();
+});
+
+document.getElementById('sort').addEventListener('change', e => {
+  sortMode = e.target.value;
+  render();
+});
+
+document.getElementById('clearBtn').addEventListener('click', () => {
+  picked.clear();
+  savePicks();
+  updateDock();
+  render();
+});
+
+function showToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 2400);
+}
+
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  const chosen = ITEMS.filter(it => picked.has(it.id));
+  if (!chosen.length) {
+    showToast('まずは「🤍 ほしい！」を1つ以上選んでね');
+    return;
+  }
+  let sum = 0;
+  const lines = ['ふるさと納税でこれ欲しい！👇', ''];
+  chosen.forEach((it, idx) => {
+    if (it.price) sum += Number(it.price);
+    lines.push(`${idx + 1}. ${it.title}（${fmtYen(it.price)}）`);
+    lines.push(it.item_url);
+  });
+  lines.push('');
+  lines.push(`合計めやす：¥${sum.toLocaleString()}（${chosen.length}点）`);
+  const txt = lines.join('\n');
+  try {
+    await navigator.clipboard.writeText(txt);
+    showToast('コピーしました！そのままLINEに貼ってね');
+  } catch(err) {
+    prompt('以下をコピーしてLINEに送ってください', txt);
+  }
+});
+
+updateDock();
+render();
+</script>
+</body>
+</html>
